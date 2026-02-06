@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="formu">
+        <input type="text" name="" id="txt">
+        <input type="submit" value="enviar">
+    </form>
+
+    <script>
+        var fotm = document.getElementById("formu")
+        fotm.addEventListener('submit', function(event){
+            document.body.style.backgroundColor = 'blue'
+            event.preventDefault();
+        })
+
+        function acao(){
+            document.body.style.backgroundColor = 'blue'
+        }
+    </script>
+</body>
+</html>

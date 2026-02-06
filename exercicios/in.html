@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="button" value="Passe o mouse" id="botao">
+    <ul>
+        <li>i</li>
+        <li>tesetr</li>
+    </ul>
+    <script>
+        var but = document.getElementById("botao")
+        but.addEventListener('mouseover', dentro)
+        but.addEventListener('mouseout', fora)
+
+
+        function dentro(){
+            but.value = "mouse dentro"
+
+        }
+        function fora(){
+            but.value = "mouse fora"
+        }
+    </script>
+</body>
+</html>

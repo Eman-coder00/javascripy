@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cont</title>
+    <style>
+        div{
+            height: 200px;
+            width: 200px;
+            background-color: aquamarine;
+            text-align: center;
+            line-height: 200px;
+            margin: 10px;
+            border: 20px solid black;
+            border-color: blueviolet;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div id="contado" value="0" onclick="soma()">0</div>
+    <script>
+        var box = document.querySelector('div#contado')
+        box.addEventListener('click', soma)
+        var num = 0
+        function soma(){
+            num ++
+            box.innerText = num
+        }
+    </script>
+</body>
+</html>

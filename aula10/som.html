@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>soma</title>
+</head>
+<body>
+    <h1>Somador</h1>
+    <input type="number" name="txtn1" id="txtn1">+
+    <input type="number" name="txtn2" id="txtn2">
+    <input type="button" value="Somar" onclick="somar()">
+    <div id="r"> Resultado</div>
+    <script>
+        function somar(){
+            var tn1 = document.getElementById('txtn1')
+            var tn2 = document.getElementById('txtn2')
+            res = document.getElementById('r')
+            var num1 = Number(tn1.value)
+            var num2 = Number(tn2.value)
+            var s = num1+num2
+            res.innerText = `a soma deu ${s}`
+
+
+
+
+
+
+        }
+
+    </script>
+</body>
+</html>

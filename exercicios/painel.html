@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            height: 200px;
+            width: 200px;
+            background-color: gray;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div id="quad"></div>
+    <input type="button" value="verde" id="verd">
+    <input type="button" value="vermelho" id ="verme">
+    <input type="button" value="resetar" id="res">
+    <script>
+        var quadrado = document.getElementById('quad')
+        var btverde = document.getElementById('verd')
+        var btverme = document.getElementById('verme')
+        var btrest = document.getElementById('res')
+        btverde.addEventListener('click', green)
+        btverme.addEventListener('click', red)
+        btrest.addEventListener('click', restar)
+        function green(){
+            quadrado.style.backgroundColor = 'green'
+        }
+        function red(){
+            quadrado.style.backgroundColor = 'red'
+        }
+        function restar(){
+            quadrado.style.backgroundColor = 'gray'
+        }
+    </script>
+</body>
+</html>

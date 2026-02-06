@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Calculador de frete</h2>
+    <h3>Digite o valor da compra</h3>
+    <input type="number" name="class" id="class">
+    <input type="submit" value="OK" onclick="frete()">
+    <div id="resultado"></div>
+
+    <script>
+        var vip = window.prompt("voce é vip?")
+        var classe = document.getElementById("class")
+        var result = document.getElementById("resultado")
+        var transform = Boolean
+        if(vip =="sim"){
+            transform = true
+        }
+        else{
+            transform = false
+        }
+        result.innerHTML = `voce é ${transform}`
+
+        function frete(){
+            if(transform == true){
+                result.innerHTML = "<p>voce nao paga frete</p>"
+            }
+            else{
+                result.innerHTML = "<p>voce paga frete</p>"
+                if(Number(classe.value) <=50){
+                    result.innerHTML+= "vai pagar 10 reais de frete"
+                }
+                else if(Number(classe.value) >50 ){
+                    result.innerHTML+= "vai pagar 20 reais de frete"
+                }
+            }
+        }
+         
+    </script>
+</body>
+</html>

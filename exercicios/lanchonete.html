@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <style>
+        p{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 20px;
+            background-color: aquamarine;
+        }
+    </style>
+</head>
+<body>
+    <h2>Escolha um numero de pedido abaixo: </h2>
+    <input type="number" name="ped" id="ped">
+    <input type="submit" value="procurar" onclick="menu()">
+    <div id="comida"></div>
+    <script>
+        var pedido = document.getElementById("ped")
+        var food = document.getElementById("comida")
+
+        function menu(){
+            var num_ped = Number(pedido.value)
+            switch(num_ped){
+                case 1:
+                    food.innerHTML = "você escolheu hamburguer"
+                    break
+                case 2: 
+                    food.innerHTML = "você escolheu pastel"  
+                    break  
+                case 3:
+                    food.innerHTML = "<P>você escolheu pizza</p>"    
+                    break
+                case 4: 
+                    food.innerHTML = "<p>você escolheu açaí</p>"
+                    break
+                default:
+                    food.innerHTML = "<p>Numero invalido</p>"            
+            }
+        }
+    </script>
+</body>
+</html>

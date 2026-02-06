@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fiscal</title>
+</head>
+<body>
+    <h2>Digite qual pais você mora: </h2>
+    <input type="text" name="txtp" id="txtp">
+    <input type="submit" value="enviar" onclick="nacio()">
+    <div id="resul">.</div>
+    <script>
+        var pais = document.getElementById("txtp")
+        var res = document.getElementById("resul")
+
+
+        function nacio(){
+            var nas = String(pais.value)
+            if(nas == "brasil"){
+            res.innerHTML = `voce é brasileiro`
+            }
+            else{
+                res.innerHTML = `voce é  estrangeiro`
+            }
+        }
+    </script>
+</body>
+</html>

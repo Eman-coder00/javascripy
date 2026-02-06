@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>verificador de idade</title>
+</head>
+<body>
+    <h2>Digite sua idade abaixo</h2>
+    <input type="number" name="idd" id="age">
+    <input type="submit" value="enviar" onclick="verificador()">
+    <div id="result"></div>
+    <script>
+        var idade = document.getElementById("age")
+        var res = document.getElementById("result")
+        function verificador(){
+            var numero = Number(idade.value)
+            res.innerHTML = `voce tem ${numero} anos`
+            if(numero<12){
+                res.innerHTML+= '<p>voce é criança</p>'
+            }
+            else if(numero>=12 && numero<18){
+                res.innerHTML+= '<p>voce é adolescente</p>'
+            }
+            else if(numero>=18 && numero<60){
+                res.innerHTML+= '<p>voce é adulto</p>'
+            }
+            else{
+                res.innerHTML+= '<p>voce é idoso</p>'
+            }
+        }
+    </script>
+</body>
+</html>
